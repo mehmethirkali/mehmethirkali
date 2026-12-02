@@ -23,6 +23,7 @@
 |---|---|---|
 | [**QuestLang**](https://github.com/mehmethirkali/questlang) | A domain-specific language and tree-walk interpreter for text RPG and quest scenarios: lexer, parser, type checks and a VS Code grammar | Python |
 | [**Vizmachine Pro**](https://github.com/mehmethirkali/vizmachine-pro) | A web-based assembly simulator and educational virtual machine | JavaScript |
+| [**GTUExcel**](https://github.com/mehmethirkali/GTUExcel) | A terminal spreadsheet with a formula engine (`SUM`, `AVG`, `STDDEV`…), viewport scrolling and CSV import/export | C++17 |
 | [**DronePathPlanner**](https://github.com/mehmethirkali/DronePathPlanner) | Curved GPS waypoint generation for drones and robotic vehicles | Python |
 | [**polygon-grid-scanner**](https://github.com/mehmethirkali/polygon-grid-scanner) | Grid waypoints inside a GPS polygon for drone area coverage | Python |
 | [**LoRa_E32_Arduino**](https://github.com/mehmethirkali/LoRa_E32_Arduino) | Point-to-point messaging between EBYTE E32 LoRa modules | C++ · Arduino |
