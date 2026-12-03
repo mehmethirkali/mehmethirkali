@@ -15,6 +15,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## 📌 Featured projects
@@ -27,4 +28,5 @@
 | [**DronePathPlanner**](https://github.com/mehmethirkali/DronePathPlanner) | Curved GPS waypoint generation for drones and robotic vehicles | Python |
 | [**polygon-grid-scanner**](https://github.com/mehmethirkali/polygon-grid-scanner) | Grid waypoints inside a GPS polygon for drone area coverage | Python |
 | [**LoRa_E32_Arduino**](https://github.com/mehmethirkali/LoRa_E32_Arduino) | Point-to-point messaging between EBYTE E32 LoRa modules | C++ · Arduino |
+| [**mnist-ann**](https://github.com/mehmethirkali/mnist-ann) | A fully connected neural network that classifies handwritten digits (97.5% test accuracy) | Python · Keras |
 | [**simple-c-classifier**](https://github.com/mehmethirkali/simple-c-classifier) | A brute-force binary classifier in plain C | C |
